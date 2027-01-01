@@ -54,8 +54,8 @@ pages = {
     "portfolio/index.html": head("Portfolio | Virtucon Ventures", U) + CLOCK + V + f"""<div class="panel fade">
   <span class="up">Virtucon Portfolio</span>
   <div class="list body">
-    <span>Holy Grail &mdash; DTC</span>
-    <span>RemiMD &mdash; Telehealth</span>
+    <span>HGV &mdash; E-commerce</span>
+    <span>Popscription &mdash; Telehealth</span>
     <span>OneTapCash &mdash; Fintech</span>
   </div>
   <a class="up" href="{U}info/">Close</a>
